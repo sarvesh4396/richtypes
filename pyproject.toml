@@ -27,7 +27,7 @@ Changelog = "https://github.com/sarvesh4396/richtypes/blob/main/CHANGELOG.md"
 Issues = "https://github.com/sarvesh4396/richtypes/issues"
 
 [build-system]
-requires = ["uv_build>=0.11.3,<0.15"]
+requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [dependency-groups]
