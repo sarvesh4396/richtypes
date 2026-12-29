@@ -1,0 +1,46 @@
+[project]
+name = "richtypes"
+version = "0.1.0"
+description = "Python list and dict with rich extended methods"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sarvesh Kumar Dwivedi", email = "heysarvesh@pm.me" }]
+requires-python = ">=3.11"
+keywords = ["list", "dict", "collections", "datatypes", "utility"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Repository = "https://github.com/sarvesh4396/richtypes"
+Changelog = "https://github.com/sarvesh4396/richtypes/blob/main/CHANGELOG.md"
+Issues = "https://github.com/sarvesh4396/richtypes/issues"
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.15"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["mypy>=2.0", "pytest>=9.0", "ruff>=0.17"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
